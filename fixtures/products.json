@@ -1,0 +1,352 @@
+[
+    {
+        "name": "Notebook Pro 15",
+        "description": "Notebook para uso profissional",
+        "categoryId": 2,
+        "price": 4599.9,
+        "stock": 100
+    },
+    {
+        "name": "Notebook Air 13",
+        "description": "Notebook ultrafino e leve para o dia a dia",
+        "categoryId": 2,
+        "price": 3799.9,
+        "stock": 80
+    },
+    {
+        "name": "Notebook Gamer X17",
+        "description": "Notebook gamer com placa de vídeo dedicada",
+        "categoryId": 2,
+        "price": 7899.9,
+        "stock": 40
+    },
+    {
+        "name": "Notebook Student 14",
+        "description": "Notebook básico para estudos e trabalhos escolares",
+        "categoryId": 2,
+        "price": 2499.9,
+        "stock": 150
+    },
+    {
+        "name": "Notebook Workstation 16",
+        "description": "Notebook de alto desempenho para edição e renderização",
+        "categoryId": 2,
+        "price": 9999.9,
+        "stock": 25
+    },
+    {
+        "name": "Desktop Office i5",
+        "description": "Computador de mesa para escritório",
+        "categoryId": 2,
+        "price": 3299.9,
+        "stock": 60
+    },
+    {
+        "name": "Desktop Gamer RTX",
+        "description": "Computador de mesa para jogos em alta resolução",
+        "categoryId": 2,
+        "price": 8499.9,
+        "stock": 30
+    },
+    {
+        "name": "Mini PC Compacto",
+        "description": "Mini computador ideal para escritórios e home office",
+        "categoryId": 2,
+        "price": 2199.9,
+        "stock": 70
+    },
+    {
+        "name": "Monitor 24 Full HD",
+        "description": "Monitor LED 24 polegadas com painel IPS",
+        "categoryId": 2,
+        "price": 899.9,
+        "stock": 120
+    },
+    {
+        "name": "Monitor 27 4K",
+        "description": "Monitor 27 polegadas com resolução 4K",
+        "categoryId": 2,
+        "price": 2399.9,
+        "stock": 55
+    },
+    {
+        "name": "Mouse Sem Fio Ergo",
+        "description": "Mouse ergonômico sem fio com sensor óptico",
+        "categoryId": 1,
+        "price": 129.9,
+        "stock": 300
+    },
+    {
+        "name": "Mouse Gamer RGB",
+        "description": "Mouse gamer com 12000 DPI e iluminação RGB",
+        "categoryId": 1,
+        "price": 199.9,
+        "stock": 200
+    },
+    {
+        "name": "Teclado Mecânico TKL",
+        "description": "Teclado mecânico compacto com switches azuis",
+        "categoryId": 1,
+        "price": 349.9,
+        "stock": 140
+    },
+    {
+        "name": "Teclado Sem Fio Slim",
+        "description": "Teclado sem fio com design fino e silencioso",
+        "categoryId": 1,
+        "price": 159.9,
+        "stock": 220
+    },
+    {
+        "name": "Combo Teclado e Mouse",
+        "description": "Kit teclado e mouse sem fio para escritório",
+        "categoryId": 1,
+        "price": 189.9,
+        "stock": 250
+    },
+    {
+        "name": "Webcam Full HD 1080p",
+        "description": "Webcam com microfone embutido para videochamadas",
+        "categoryId": 1,
+        "price": 249.9,
+        "stock": 130
+    },
+    {
+        "name": "Mousepad Extra Grande",
+        "description": "Mousepad de tecido com base antiderrapante 90x40 cm",
+        "categoryId": 1,
+        "price": 79.9,
+        "stock": 400
+    },
+    {
+        "name": "Hub USB-C 7 em 1",
+        "description": "Hub com HDMI, USB 3.0, leitor de cartão e carregamento",
+        "categoryId": 1,
+        "price": 219.9,
+        "stock": 180
+    },
+    {
+        "name": "Impressora Multifuncional",
+        "description": "Impressora jato de tinta com Wi-Fi e scanner",
+        "categoryId": 1,
+        "price": 749.9,
+        "stock": 65
+    },
+    {
+        "name": "Suporte para Notebook",
+        "description": "Suporte de alumínio ajustável para notebook",
+        "categoryId": 1,
+        "price": 119.9,
+        "stock": 210
+    },
+    {
+        "name": "Smartphone Galaxy One 128GB",
+        "description": "Smartphone com tela AMOLED e câmera tripla",
+        "categoryId": 3,
+        "price": 2299.9,
+        "stock": 150
+    },
+    {
+        "name": "Smartphone Ultra 256GB",
+        "description": "Smartphone topo de linha com câmera de 200 MP",
+        "categoryId": 3,
+        "price": 5999.9,
+        "stock": 60
+    },
+    {
+        "name": "Smartphone Lite 64GB",
+        "description": "Smartphone de entrada com bateria de longa duração",
+        "categoryId": 3,
+        "price": 1199.9,
+        "stock": 200
+    },
+    {
+        "name": "Tablet Pad 10",
+        "description": "Tablet de 10 polegadas com 64 GB de armazenamento",
+        "categoryId": 3,
+        "price": 1599.9,
+        "stock": 90
+    },
+    {
+        "name": "Tablet Pro 12",
+        "description": "Tablet de 12 polegadas com caneta stylus inclusa",
+        "categoryId": 3,
+        "price": 3899.9,
+        "stock": 45
+    },
+    {
+        "name": "Smartwatch Fit Pro",
+        "description": "Relógio inteligente com GPS e monitor cardíaco",
+        "categoryId": 3,
+        "price": 899.9,
+        "stock": 110
+    },
+    {
+        "name": "Pulseira Fitness Band",
+        "description": "Pulseira inteligente com monitoramento de sono e passos",
+        "categoryId": 3,
+        "price": 249.9,
+        "stock": 280
+    },
+    {
+        "name": "Carregador Rápido 65W",
+        "description": "Carregador USB-C com tecnologia GaN",
+        "categoryId": 3,
+        "price": 179.9,
+        "stock": 350
+    },
+    {
+        "name": "Power Bank 20000mAh",
+        "description": "Bateria portátil com carregamento rápido",
+        "categoryId": 3,
+        "price": 199.9,
+        "stock": 240
+    },
+    {
+        "name": "Capa Protetora Premium",
+        "description": "Capa de silicone com proteção contra quedas",
+        "categoryId": 3,
+        "price": 59.9,
+        "stock": 500
+    },
+    {
+        "name": "Fone Bluetooth Pro",
+        "description": "Fone de ouvido sem fio com cancelamento de ruído",
+        "categoryId": 4,
+        "price": 799.9,
+        "stock": 130
+    },
+    {
+        "name": "Fone Intra-auricular TWS",
+        "description": "Fone sem fio com case de carregamento",
+        "categoryId": 4,
+        "price": 299.9,
+        "stock": 260
+    },
+    {
+        "name": "Headset Gamer 7.1",
+        "description": "Headset com som surround virtual e microfone destacável",
+        "categoryId": 4,
+        "price": 399.9,
+        "stock": 150
+    },
+    {
+        "name": "Caixa de Som Portátil",
+        "description": "Caixa Bluetooth à prova d'água com 12h de bateria",
+        "categoryId": 4,
+        "price": 349.9,
+        "stock": 170
+    },
+    {
+        "name": "Soundbar 2.1",
+        "description": "Soundbar com subwoofer sem fio para TV",
+        "categoryId": 4,
+        "price": 1099.9,
+        "stock": 50
+    },
+    {
+        "name": "Smart TV 50 4K",
+        "description": "Smart TV LED 50 polegadas com resolução 4K",
+        "categoryId": 4,
+        "price": 2799.9,
+        "stock": 45
+    },
+    {
+        "name": "Smart TV 65 QLED",
+        "description": "Smart TV QLED 65 polegadas com HDR",
+        "categoryId": 4,
+        "price": 5499.9,
+        "stock": 20
+    },
+    {
+        "name": "Projetor Full HD",
+        "description": "Projetor com 3000 lumens e conexão HDMI",
+        "categoryId": 4,
+        "price": 1899.9,
+        "stock": 35
+    },
+    {
+        "name": "Microfone Condensador USB",
+        "description": "Microfone para streaming, podcasts e gravações",
+        "categoryId": 4,
+        "price": 449.9,
+        "stock": 85
+    },
+    {
+        "name": "Câmera de Ação 4K",
+        "description": "Câmera esportiva com estabilização e caixa à prova d'água",
+        "categoryId": 4,
+        "price": 999.9,
+        "stock": 70
+    },
+    {
+        "name": "Lâmpada Inteligente Wi-Fi",
+        "description": "Lâmpada LED RGB controlada por aplicativo",
+        "categoryId": 5,
+        "price": 69.9,
+        "stock": 450
+    },
+    {
+        "name": "Tomada Inteligente",
+        "description": "Tomada Wi-Fi com medição de consumo de energia",
+        "categoryId": 5,
+        "price": 89.9,
+        "stock": 380
+    },
+    {
+        "name": "Câmera de Segurança Wi-Fi",
+        "description": "Câmera interna Full HD com visão noturna",
+        "categoryId": 5,
+        "price": 229.9,
+        "stock": 160
+    },
+    {
+        "name": "Campainha Inteligente",
+        "description": "Campainha com vídeo e áudio bidirecional",
+        "categoryId": 5,
+        "price": 459.9,
+        "stock": 75
+    },
+    {
+        "name": "Fechadura Digital",
+        "description": "Fechadura eletrônica com senha, biometria e aplicativo",
+        "categoryId": 5,
+        "price": 1299.9,
+        "stock": 40
+    },
+    {
+        "name": "Assistente Virtual com Tela",
+        "description": "Smart display com assistente de voz integrado",
+        "categoryId": 5,
+        "price": 699.9,
+        "stock": 90
+    },
+    {
+        "name": "Roteador Wi-Fi 6",
+        "description": "Roteador dual band com cobertura para até 150 m²",
+        "categoryId": 5,
+        "price": 549.9,
+        "stock": 120
+    },
+    {
+        "name": "Repetidor de Sinal Wi-Fi",
+        "description": "Repetidor para ampliar a cobertura da rede sem fio",
+        "categoryId": 5,
+        "price": 149.9,
+        "stock": 200
+    },
+    {
+        "name": "Nobreak 1200VA",
+        "description": "Nobreak com proteção para computadores e equipamentos",
+        "categoryId": 5,
+        "price": 649.9,
+        "stock": 55
+    },
+    {
+        "name": "Cabo HDMI 2.1 2m",
+        "description": "Cabo HDMI de alta velocidade com suporte a 4K e 8K",
+        "categoryId": 5,
+        "price": 49.9,
+        "stock": 600
+    }
+]
